@@ -40,7 +40,7 @@ cursor.execute("DROP TABLE IF EXISTS credentials")
 cursor.execute("""CREATE TABLE IF NOT EXISTS credentials
                   (
                       id       INTEGER PRIMARY KEY AUTOINCREMENT,
-                      login    VARCHAR(50) UNIQUE NOT NULL,
+                      login    VARCHAR(50)        NOT NULL,
                       password TEXT               NOT NULL,
                       user_id  INTEGER            NOT NULL,
 
